@@ -1,4 +1,4 @@
-# ระบบสารสนเทศเพื่อการประเมินสมรรถนะครู (Frontend)
+# ระบบประเมินการสอนของคร (Frontend)
 
 วิทยาลัยอาชีวศึกษานครปฐม — React 19 + Vite + TailwindCSS v4 + TanStack Query
 
